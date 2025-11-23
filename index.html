@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Front-End Class Registration</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="registration-container">
+      <div class="form-wrapper">
+        <h1>Join Our Free 6-Week Front-End Development Class</h1>
+        <p class="intro">
+          Learn the fundamentals of modern web development — HTML, CSS, and
+          JavaScript — guided by experienced mentors.
+        </p>
+
+        <form class="register-form" action="#" method="post">
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+234 000 000 0000"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="experience">Experience Level</label>
+            <select id="experience" name="experience" required>
+              <option value="">Select your experience level</option>
+              <option value="beginner">Beginner (New to coding)</option>
+              <option value="intermediate">
+                Intermediate (Some HTML/CSS knowledge)
+              </option>
+              <option value="advanced">
+                Advanced (Familiar with JS frameworks)
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="schedule">Preferred Learning Schedule</label>
+            <select id="schedule" name="schedule" required>
+              <option value="">Select your preferred time</option>
+              <option value="weekday">Weekday (Mon–Fri, 6PM–8PM)</option>
+              <option value="weekend">Weekend (Sat & Sun, 10AM–1PM)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="motivation">Why do you want to join?</label>
+            <textarea
+              id="motivation"
+              name="motivation"
+              rows="4"
+              placeholder="Tell us your reason for joining..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn">Register Now</button>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
